@@ -1,0 +1,4 @@
+[2024-11-19 21:00:00] Moataz: Hello everyone!
+[2024-11-19 21:01:12] Sarah: Hi Moataz!
+[2024-11-19 21:02:33] Moataz: Testing the chat system :)
+[2024-11-19 21:03:45] Sarah: Looks good!
